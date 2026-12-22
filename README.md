@@ -5,6 +5,7 @@ Wide field Toonotopy is an experiment designed in 2018 and updated in 2026. It i
 If you use the experiment for your mapping study, cite:
 
 Finzi et al, Nature Communications (2021): https://www.nature.com/articles/s41467-021-22524-2.pdf 
+
 Yao et al, Communications Biology (2027)
 
 During the experiments participants view while fixating a traveling bar sweeping the visual field in 4 directions in the following sequence: 
