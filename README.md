@@ -1,7 +1,10 @@
 
-# Wide field toonotopy
+# Wide field Toonotopy
 
-Wide field toonotopy is an experiment designed in 2018. It is used to map pRFs across the entire visual system.
+Wide field Toonotopy is an experiment designed in 2018 and updated in 2026. It is used to map pRFs across the entire visual system using bar stimuli containing snippets of colored cartoons containing many shapes, objects, faces, and text changing at a rate of 8Hz per location.
+If you use the experiment for your mapping study, cite:
+Finzi et al, Nature Communications (2021): https://www.nature.com/articles/s41467-021-22524-2.pdf 
+Yao et al, Communications Biology (2027)
 
 During the experiments participants view while fixating a traveling bar sweeping the visual field in 4 directions in the following sequence: 
 - left-> right
