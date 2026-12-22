@@ -1,7 +1,7 @@
 
 # Wide field Toonotopy
 
-Wide field Toonotopy is an experiment designed in 2018 and updated in 2026. It is used to map population receptive fields (pRFs) across the entire visual system using bar stimuli containing snippets of colored cartoons containing shapes, objects, faces, and text changing at a rate of 8Hz per location.
+Wide field Toonotopy is an experiment designed in 2018 and updated in 2026. It is used to map population receptive fields (pRFs) across the entire visual system using bar stimuli containing snippets of colored cartoons containing shapes, objects, faces, and text changing at a rate of 8Hz per bar location.
 If you use the experiment for your mapping study, cite:
 Finzi et al, Nature Communications (2021): https://www.nature.com/articles/s41467-021-22524-2.pdf 
 Yao et al, Communications Biology (2027)
